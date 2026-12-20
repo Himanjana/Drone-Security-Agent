@@ -1,0 +1,12 @@
+{
+  "after_hours": {"start": "22:00", "end": "05:00"},
+  "restricted_zones": ["rooftop", "fuel depot"],
+  "known_vehicles": ["blue ford f150 truck"],
+  "loiter_minutes": 10,
+  "presence_gap_minutes": 20,
+  "repeat_entry_threshold": 2,
+  "min_battery_pct": 20,
+  "max_altitude_m": 120,
+  "cooldown_minutes": 30,
+  "hazard_cooldown_minutes": 10
+}
